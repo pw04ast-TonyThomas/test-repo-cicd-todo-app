@@ -1,0 +1,10 @@
+{
+  "name": "hello-staging-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API hello world pour tester le déploiement staging via le bastion",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
